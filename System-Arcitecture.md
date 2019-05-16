@@ -1,6 +1,10 @@
 # Requirments
 # Principles
+he system archicture should follow the twelf fator app describr in «The Twelve-Factor App Adam Wiggins»
 
+Utdrag fra: Adam Wiggins. «The Twelve-Factor App.» Apple Books. 
+## Code Base
+## Config
 The system archicture should follow the twelf fator app describr in 
 
 ## Store Configuration in the enviroment
