@@ -1,4 +1,10 @@
 # Requirments
+## Reliablity
+
+## Security
+
+## Maintainability
+
 # Principles
 he system archicture should follow the twelf fator app describr in «The Twelve-Factor App Adam Wiggins»
 
