@@ -18,15 +18,23 @@ As a developer I want that it should take 8 hours from staring development of a 
 
 As a Developer I want that the time from I click on a button until action is don to be 3 sek when 20 users uses the system so that user is satisfied. 
 
-As a Developer I want that when I commit the code change should the changes be possible to use whith a acceptabe quality in 10 minutes so that
+As a Developer I want that when I commit the code change should the changes be possible to use with a acceptabe quality in 10 minutes so that
+
+As a Developer I want that the todo development enviroment should be ready for development within 1 hour on a Mach Prod that only contains MacOS so that
 
 # Principles
 The system archicture should follow the twelve factor app descriebe in «The Twelve-Factor App Adam Wiggins»
 
 Utdrag fra: Adam Wiggins. «The Twelve-Factor App.» Apple Books. 
 ## Code Base
+The code base is stored in the Github repositoris . The sotfware product that is build in Travis from the code base is deployd to the test and proudction enviroment on Google Cloud App Engine. Before commit the source code is run on MacBook developer machine.
+## Dependnecies
+The third party libaray is declared explisiet
+the frontend Javascript with the use of npm and declare the dependencie in package.json
+the backend Java with use of gradle  and declare the dependencies in build.gradle
 ## Config
 Store Configuration in the enviroment
+All the configuraton files is stored in GitHub repository
 
 Show the front end code
 
