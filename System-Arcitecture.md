@@ -15,6 +15,8 @@ As a developer I want that it should take 8 hours from staring development of a 
 
 As a Developer I want that the time from I click on a button until action is don to be 3 sek when 20 users uses the system so that user is satisfied. 
 
+As a Developer I want that when I commit the code change should the changes be possible to use whith a acceptabe quality in 10 minutes so that
+
 # Principles
 The system archicture should follow the twelve factor app descriebe in «The Twelve-Factor App Adam Wiggins»
 
