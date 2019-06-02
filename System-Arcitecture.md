@@ -28,13 +28,28 @@ The system archicture should follow the twelve factor app descriebe in «The Twe
 Utdrag fra: Adam Wiggins. «The Twelve-Factor App.» Apple Books. 
 ## Code Base
 The code base is stored in the Github repositoris . The sotfware product that is build in Travis from the code base is deployd to the test and proudction enviroment on Google Cloud App Engine. Before commit the source code is run on MacBook developer machine.
+
 ## Dependnecies
 The third party libaray is declared explisiet
 the frontend Javascript with the use of npm and declare the dependencie in package.json
 the backend Java with use of gradle  and declare the dependencies in build.gradle
+
 ## Config
 Store Configuration in the enviroment
-All the configuraton files is stored in GitHub repository
+All the configuraton files is stored in GitHub repository.
+The configuraion is stored as envroment variables in files that are read by the javacript component dotenv . Wich configuraion file to use is decided by NODE_ENV in commands in package.json
+
+The service account key encrtpted before it is stored.
+
+## Build, Relase ,Run
+
+The source code is build in a buid job Travis.
+The config file is combined with the build and deployd to the test enviroent
+
+##Prosesses
+The application is deployd as 2 services the frontend and backend. These serveice are intansiated as sepearted prosesse.
+
+![](https://github.com/steinko/todobackend/models/CDCIPipline.png) 
 
 Show the front end code
 
