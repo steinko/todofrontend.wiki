@@ -11,6 +11,10 @@ As a Developer I want that only my account and the service account should have a
 As a developer I want that it should take 8 hours to get a deploy the todo system to a new enviroment so that 
 As a developer I want that it should take 8 hours from staring development of a software capability until it is relased to production so that 
 
+## Performance
+
+As a Developer I want that the time from I click on a button until action is don to be 3 sek when 20 users uses the system so that user is satisfied. 
+
 # Principles
 The system archicture should follow the twelve factor app descriebe in «The Twelve-Factor App Adam Wiggins»
 
