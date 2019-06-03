@@ -1,3 +1,6 @@
+# Buisness Goals
+Thoruput
+
 # Requirments
 ## Reliablity
 As a Developer I want that when I commit source code the deployment fails only on 2 of 10 times so that
@@ -12,7 +15,9 @@ As a Developer I want that only my account and the service account should have a
 ## Maintainability
 As a developer I want that it should take 8 hours to get a deploy the todo system to a new enviroment so that 
 
-As a developer I want that it should take 8 hours from staring development of a software capability until it is relased to production so that 
+As a developer I want that it should take 8 hours from staring development of a software capability until it is relased to production so that so that 
+
+As a Developer i want to observer the state of software product during execution so that bugs is fixed in short time
 
 ## Performance
 
