@@ -1,8 +1,15 @@
 # Buisness Goals
 Thoruput
+  A capability of bugfix should be implemnnetd in 1 week
+Quality
+  Only 3 of 10 implemented  capability must be changed in later iterations
+
+  
 
 # Requirments
 ## Reliablity
+As a Developer I want that only 1 of 10 commits brake the build so that
+As a Developer I wan that on avarage of 10 broken build it should take 15 minute before sucessfull build so that
 As a Developer I want that when I commit source code the deployment fails only on 2 of 10 times so that
 
 As a Developer I want that that 70% code coverage of the unit and integration tests so that 
