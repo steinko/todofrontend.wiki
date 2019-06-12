@@ -1,7 +1,7 @@
 # Buisness Goals
-##Thoruput
+## Thoruput
   A capability of bugfix should be implemnnetd in 1 week
-##Quality
+## Quality
   Only 3 of 10 implemented  capability must be changed in later iterations
 
   
