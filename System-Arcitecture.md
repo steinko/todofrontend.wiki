@@ -84,6 +84,8 @@ Automate as much as possible of the software development process
 
 Keep the technical debt low
 
+Deliver buissness value frequenluy before cloud vendor portability 
+
 # Structure
 ## Implementaion Structure
 ## Distibution Structure
