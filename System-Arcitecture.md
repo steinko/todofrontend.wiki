@@ -82,6 +82,8 @@ You ain´t gonna need it (YAGIN)
 
 Automate as much as possible of the software development process
 
+Keep the technical debt low
+
 # Structure
 ## Implementaion Structure
 ## Distibution Structure
