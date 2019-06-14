@@ -78,7 +78,7 @@ Deliver increments to production often
 
 Always know the quality of the software product
 
-You ain´t gonna need it (YAGIN) 
+Desing as simple as posible. No extra complexity. You ain´t gonna need it (YAGIN) 
 
 Automate as much as possible of the software development process
 
