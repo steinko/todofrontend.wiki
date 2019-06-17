@@ -114,7 +114,19 @@ Determine which view should display the result page and forward the model inform
 Model
   @Serveice
 
-## Inverse Dependnency
+## Dependncy Injection
+
+@SpringBootApplication
+
+@Bean
+@Controller
+@Service
+
+@SpringBootTest
+
+###  Maintainability
+#### Testability
+      
 
 
 
