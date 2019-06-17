@@ -127,7 +127,7 @@ Model
 
 ###  Maintainability
 #### Testability
-      
+ Dependency injection should make your code less dependent on the container than it would be with traditional Java EE development    
 
 
 
