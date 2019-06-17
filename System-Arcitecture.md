@@ -95,7 +95,7 @@ Deliver buissness value frequenluy before cloud vendor portability
 #### Analysability
      Seperation of responsibility make code easier to understand
 
-####  Tesability
+####  Testability
     Easyer to test buisess logic trouh a api (servive) than to gui
 
 Template View
@@ -114,7 +114,8 @@ Determine which view should display the result page and forward the model inform
 Model
   @Serveice
 
-## Dependncy Injection
+## Dependncy Injection (Inversion of Control)
+
 
 @SpringBootApplication
 
