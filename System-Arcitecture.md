@@ -86,6 +86,32 @@ Keep the technical debt low
 
 Deliver buissness value frequenluy before cloud vendor portability 
 
+# Patterns
+## Model View Controller
+### Portability
+   Poseebility to use different View  
+ 
+### Maintainabilit
+#### Analysability
+     Seperation of responsibility make code easier to understand
+
+####  Tesability
+    Easyer to test buisess logic trouh a api (servive) than to gui
+
+Template View
+ React Pages
+
+Page Controler
+  @Controller
+  @Request Mapping
+
+Model
+  @Serveice
+
+## Inverse Dependnency
+
+
+
 # Structure
 ## Implementaion Structure
 ## Distibution Structure
