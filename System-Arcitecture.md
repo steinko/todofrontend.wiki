@@ -144,6 +144,29 @@ Model
 ### Deployment
 ## Clasess
 
+# Technology
+Java
+Junit 5
+Spring Boot
+Spring Boot Test
+Gradle
+Javadoc
+Jacco
+
+
+Javascipt
+React
+Jest
+Cypress
+Cucumber
+Selenium
+Enzyme
+Eslint
+npm
+
+
+
+
 
 # References
 
