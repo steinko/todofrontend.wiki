@@ -165,6 +165,13 @@ Eslint
 npm
 
 
+Travis
+SonarCloud
+Google Cloud Appenging
+Docker
+Ansible
+
+
 
 
 
