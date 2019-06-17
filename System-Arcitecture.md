@@ -145,33 +145,78 @@ Model
 ## Clasess
 
 # Technology
-Java
-Junit 5
-Spring Boot
-Spring Boot Test
-Gradle
-Javadoc
-Jacco
+> Java
+> Junit 5
+> Spring Boot
+> Spring Boot Test
+> Gradle
+> Javadoc
+> Jacco
 
 
-Javascipt
-React
-Jest
-Cypress
-Cucumber
-Selenium
-Enzyme
-Eslint
-npm
+> Javascipt
+> React
+> Jest
+> Cypress
+> Cucumber
+> Selenium
+> Enzyme
+> Eslint
+> npm
 
 
-Travis
-SonarCloud
-Google Cloud Appenging
-Docker
-Ansible
-Git
-Github
+> Travis
+> SonarCloud
+> Google Cloud Appenging
+> Docker
+> Ansible
+> Git
+> Github
+
+#Test Strategy
+## React
+### Functional Unit Testing
+The testing of the React Components is exeuted by use of Jest and Enzyme
+An example on a test are:
+
+### Functial Integraion Testing
+The testing of fuctionality the need more than one react compnent is exuted by Rest
+###  Functional System Test 
+The fucntion of the system is test with Cypress, Cucumber and Seleniun
+
+## Java
+
+### Web Layer
+### Functional Unit Test 
+The functional unit tets is done with Junit 5 and @WebMvcTest. A exmple on this teste is testing Hellow World Controller
+
+`@RestController``
+`public class HelloWorldController{``
+	`HelloWorldController() {}``
+	`@CrossOrigin(origins = "*" )``
+	`@RequestMapping(method= RequestMethod.GET,path="/hello-world")``
+	`public String helloWorld() {``
+		``return "Hello World";``
+	`}`
+
+
+The test for this class look  like this 
+`@WebMvcTest(HelloWorldController.class)`
+`public class HelloWorldAPITest {`
+	
+	`@Autowired`
+    `private MockMvc mvc;`
+	
+	
+	  
+	
+	   `@Test`
+	    `public void shouldReciveHelloWorld() throws Exception {`
+		 `this.mvc.perform(get("/hello-world"))`
+		 `.andExpect(status().isOk())`
+		 `.andExpect(content().contentType("text/plain; charset=UTF-8"))`
+         `.andExpect(content().string(containsString("Hello World")));`
+	    `}`
 
 
 
