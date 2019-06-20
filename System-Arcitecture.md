@@ -90,13 +90,37 @@ Deliver buissness value frequenluy before cloud vendor portability
 ## Model View Controller
 ### Portability
    Poseebility to use different View  
+
+#### Installability
+     Automation of cration of google cloud project with Ansible
+     Automation of deployment of docker components with Travis
+
+##### Adaptability
+
+##### Replaceability
+
+##### Coexistence 
  
 ### Maintainabilit
 #### Analysability
      Seperation of responsibility make code easier to understand
+      
+     Follow a code standard make code easier to udererstand
+     Uses : 
+      Eslint for Javascript
+     Checkstyle and PDM for Java
+
+      Arcitecure Adherance
+      Uses Doxgeg and Evolotonary Archecture stadard to adhernace archictacture this make arcitecture easier to understand
+
+     Exutable Speisifation k
+
+#### Changeability
+
+#### Stability
 
 ####  Testability
-    Easyer to test buisess logic trouh a api (servive) than to gui
+    Easyer to test buisess logic trouh a api (servive) than to gui uses cypress to test API
 
 Template View
  React Pages
