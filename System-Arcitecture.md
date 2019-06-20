@@ -165,7 +165,10 @@ Model
 ## Tooling
 ### Development
 ### Testing
+### Continuose Integraion
+     Autoation reduce errors and integration time
 ### Deployment
+Automated Deploymnet reduce errors and deployment time
 ## Clasess
 
 # Technology
