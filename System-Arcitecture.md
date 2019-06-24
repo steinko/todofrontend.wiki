@@ -38,6 +38,14 @@ As a Developer I want that when I commit the code change should the changes be p
 
 As a Developer I want that the todo development enviroment should be ready for development within 1 hour on a Mach Prod that only contains MacOS so that
 
+## Usability
+
+### Operability
+As a Developer I want that anyone should be able to run the automated test on their own machine or on test enviroment so that
+
+As a Developer I want that anyone should be able to build and deploy their changed code in to test and production enviroment so that
+As a Developer I want the anyone should be able to commit their code changes and build the sofware product so that 
+
 # Principles
 ## The Twelve-Factor App Principles
 The system archicture should follow the twelve factor app descriebe in «The Twelve-Factor App Adam Wiggins»
