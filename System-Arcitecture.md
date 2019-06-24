@@ -46,6 +46,19 @@ As a Developer I want that anyone should be able to run the automated test on th
 As a Developer I want that anyone should be able to build and deploy their changed code in to test and production enviroment so that
 As a Developer I want the anyone should be able to commit their code changes and build the sofware product so that 
 
+## Functionality
+
+### Comlpiance
+As a User I want to add a todo activity so that 
+
+### Security
+
+As a Developer I want that only approved clients should have access to servere so that 
+
+### Suiteability
+
+As a user I want to be effective in handling  mye activites so that
+
 # Principles
 ## The Twelve-Factor App Principles
 The system archicture should follow the twelve factor app descriebe in «The Twelve-Factor App Adam Wiggins»
