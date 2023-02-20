@@ -84,7 +84,7 @@ The service account key encrtpted before it is stored.
 The source code is build in a buid job Travis.
 The config file is combined with the build and deployd to the test enviroent
 
-###Prosesses
+### Prosesses
 The application is deployd as 2 services the frontend and backend. These serveice are intansiated as sepearted prosesse.
 
 ![](https://github.com/steinko/todobackend/models/CDCIPipline.png) 
@@ -272,18 +272,18 @@ The test for this class look  like this
 #### Pulumi
 ### Testing
 #### Low Level Testing
-#####Unit testing of the code  
+##### Unit testing of the code  
 Pulumi unit test
 Jest
 Pulumi Mocking to make the files indepenable tesable
 
-#####Low Level tesing of runing resource
+##### Low Level tesing of runing resource
 Use of AWS api and jest to test idividual resources
 
 ##### Static Test
 Eslint on coded
 
-#####Synax check 
+##### Synax check 
 Javasript syncax check
 
 #### Middel Level Testing
