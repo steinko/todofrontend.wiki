@@ -269,6 +269,7 @@ The test for this class look  like this
 
 ## AWS Infrastructure
 ### Developing
+Provison and testing AWS infrastructure is done by use of Typescript, Pulumi and AWS API on AWS cloud.
 Least Privilige and zero trust security
 #### Pulumi
 ### Testing
@@ -297,6 +298,7 @@ Use AWS API and Jest
 #### Top Level
 Tesing of a service wher all the tire is deployed and connected.
 Examle Hello World servirce
+Testing Tools are Cypress, Cucumber, Eslint
  
 
 
