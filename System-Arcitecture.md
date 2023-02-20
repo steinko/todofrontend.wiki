@@ -105,7 +105,15 @@ Automate as much as possible of the software development process
 
 Keep the technical debt low
 
-Deliver buissness value frequenluy before cloud vendor portability 
+Deliver buissness value frequenluy before cloud vendor portability
+
+Only one item pr team member  as Work In Progress
+
+Small Batches goal delver a item in 4h
+
+Trunck based delivery only one branch pr team member goal to integrate into main barnch in 4 h
+
+All product artifacts should be under version controll  
 
 # Patterns
 ## Model View Controller
