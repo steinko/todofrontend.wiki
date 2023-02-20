@@ -269,6 +269,7 @@ The test for this class look  like this
 
 ## AWS Infrastructure
 ### Developing
+Least Privilige and zero trust security
 #### Pulumi
 ### Testing
 #### Low Level Testing
@@ -276,6 +277,7 @@ The test for this class look  like this
 Pulumi unit test
 Jest
 Pulumi Mocking to make the files indepenable tesable
+Secuity Testing What access to resources has the tested resource.
 
 ##### Low Level tesing of runing resource
 Use of AWS api and jest to test idividual resources
