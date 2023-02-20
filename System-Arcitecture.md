@@ -293,6 +293,9 @@ Javasript syncax check
 Testing each tire indviually
 Examle:  serverless arcitecture
 Test the database ture, the lamda function tire, the API getway tire and the web tire.
+The web tire can be isolated by using web mock
+The API gate way can be isolate by ****
+The function can be isolate by using memory database
 Use AWS API and Jest 
 
 #### Top Level
