@@ -117,6 +117,8 @@ All product artifacts should be under version controll
 
 Application and Infrastucture is concurrenly developed and tested. 
 
+All artifacts has shared ownership 
+
 # Patterns
 ## Model View Controller
 ### Portability
