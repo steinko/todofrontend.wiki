@@ -200,6 +200,8 @@ Automated Deploymnet reduce errors and deployment time
 > Gradle
 > Javadoc
 > Jacco
+> Mockito
+> APITesttool
 
 
 > Javascipt
@@ -207,17 +209,19 @@ Automated Deploymnet reduce errors and deployment time
 > Jest
 > Cypress
 > Cucumber
-> Selenium
-> Enzyme
+> React Test Libary
+> React Mock 
 > Eslint
 > npm
 
 
-> Travis
+> Gitlab
 > SonarCloud
-> Google Cloud Appenging
+> Google Cloud Appengin
 > Docker
 > Ansible
+> Pulium
+> AWS
 > Git
 > Github
 
@@ -305,15 +309,15 @@ Testing Tools are Cypress, Cucumber, Eslint
 
 ## Monitoring
 Datadog
-## CI/CD Pipline
+### CI/CD Pipline
 
-## Tests
+### Tests
 
-## Application
+### Application
 
-##Infrastructure
+### Infrastructure
  
-##Fitnessfunction
+## Fitnessfunction
 
 ## Technicl Debth
 
