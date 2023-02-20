@@ -267,6 +267,37 @@ The test for this class look  like this
 	    `}`
 
 
+## AWS Infrastructure
+### Developing
+#### Pulumi
+### Testing
+#### Low Level Testing
+#####Unit testing of the code  
+Pulumi unit test
+Jest
+Pulumi Mocking to make the files indepenable tesable
+
+#####Low Level tesing of runing resource
+Use of AWS api and jest to test idividual resources
+
+##### Static Test
+Eslint on coded
+
+#####Synax check 
+Javasript syncax check
+
+#### Middel Level Testing
+Testing each tire indviually
+Examle:  serverless arcitecture
+Test the database ture, the lamda function tire, the API getway tire and the web tire.
+Use AWS API and Jest 
+
+#### Top Level
+Tesing of a service wher all the tire is deployed and connected.
+Examle Hello World servirce
+ 
+
+
 
 
 
