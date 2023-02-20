@@ -113,7 +113,9 @@ Small Batches goal delver a item in 4h
 
 Trunck based delivery only one branch pr team member goal to integrate into main barnch in 4 h
 
-All product artifacts should be under version controll  
+All product artifacts should be under version controll 
+
+Application and Infrastucture is concurrenly developed and tested. 
 
 # Patterns
 ## Model View Controller
