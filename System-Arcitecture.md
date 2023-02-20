@@ -302,9 +302,20 @@ Use AWS API and Jest
 Tesing of a service wher all the tire is deployed and connected.
 Examle Hello World servirce
 Testing Tools are Cypress, Cucumber, Eslint
+
+## Monitoring
+Datadog
+## CI/CD Pipline
+
+## Tests
+
+## Application
+
+##Infrastructure
  
+##Fitnessfunction
 
-
+## Technicl Debth
 
 
 
